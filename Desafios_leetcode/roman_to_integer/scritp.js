@@ -25,6 +25,21 @@ var validacao = function(palavra_romana, romanos){
         console.log('Numero muito grande, tamano máximo permitido é de 15 caracteres!')
     }
 
+    let cont_quatro = []
+
+    for(let j=0; j < valida_p.length; j++){
+        cont_quatro.push(valida_p[j])
+        if(cont_quatro.length > 3){
+            let teste01 = valida_p[j] === cont_quatro[j-1]
+            let teste02 = valida_p[j] === cont_quatro[j-2]
+            let teste03 = valida_p[j] === cont_quatro[j-3]
+            if(teste01 && teste02 && teste03){
+                console.log('Não pode existir mais de três números do mesmo tipo juntos')
+            }
+            
+        }
+    }
+
     return erros.length === 0
 }
 
@@ -39,4 +54,4 @@ var romanToInt = function(s) {
     return valida
 };
 
-console.log(`${romanToInt('Emerson Gomes Vanderlei da Silva')}`)
+console.log(`${romanToInt('xxxx')}`)
