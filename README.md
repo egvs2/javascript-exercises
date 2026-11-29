@@ -10,7 +10,8 @@ Este repositório serve como:
 
 • Material de consulta para revisão de conceitos
 
-📦 javascript-exercises 
+📦 javascript-exercises
+ 
 ├── 📂 Desafios_leetcode
 
 ├── 📂 freecode-camp
