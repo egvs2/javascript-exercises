@@ -6,11 +6,12 @@ Este repositório serve como:
 
 • Registro do meu progresso no aprendizado de JavaScript
 
-• Portfólio de exercícios resolvidos baseados na grade curricular curso de javascript do **freecodecamp**.
+• Portfólio de exercícios resolvidos baseados na grade curricular curso de javascript do [Freecodecamp](https://www.freecodecamp.org/) e do banco de exercícios do [Leetcode](https://leetcode.com/).
 
 • Material de consulta para revisão de conceitos
 
 📦 javascript-exercises 
+├── 📂 Desafios_leetcode
 
 ├── 📂 freecode-camp
 
@@ -27,6 +28,7 @@ Este repositório serve como:
 │   ├── 📂 objects
 
 │   ├── 📂 strings-e-textos
+
 
 └── 📜 README.md
 
