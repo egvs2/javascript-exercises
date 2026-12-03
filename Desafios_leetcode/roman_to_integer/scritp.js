@@ -19,12 +19,10 @@ var validacao = function(palavra_romana, romanos){
 
     if(erros.length > 0){
         erros.push('Esses caracteres não representam númeos')
-        console.log(`Esses caracteres não representam númeos ${erros.join(', ')}`)
     }
 
     if(valida_p.length > 15){
         erros.push('Numero muito grande, tamano máximo permitido é de 15 caracteres!')
-        console.log('Numero muito grande, tamano máximo permitido é de 15 caracteres!')
     }
 
     let cont_quatro = []
@@ -37,9 +35,7 @@ var validacao = function(palavra_romana, romanos){
             let teste03 = valida_p[j] === cont_quatro[j-3]
             if(teste01 && teste02 && teste03){
                 erros.push('Não pode existir mais de três números do mesmo tipo juntos')
-                console.log('Não pode existir mais de três números do mesmo tipo juntos')
             }
-            
         }
     }
 
@@ -56,34 +52,24 @@ var romanToInt = function(s) {
     
     const {valido, mensagem} = validacao(s, numero)
 
+    let digt_atual = 0
+    let digt_anterior = 0
     let soma = 0
 
     if(valido){
-        for(let k=0; k < mensagem.length; k++){
-            let soma_parcial = 0
-            let se_impar = k >= 1 && k%2===1
-            let se_maior = numero[mensagem[k]] > numero[mensagem[k-1]]
-
-            let ver_um = numero[mensagem[k]]
-            let ver_menos_um = numero[mensagem[k-1]]
-
-            if(se_impar && se_maior){
-                soma_parcial = numero[mensagem[k]] - numero[mensagem[k-1]]
-                soma += soma_parcial
-            }
-            if(k === 0 || k%2===0){
-                soma_parcial = 0
-                soma += soma_parcial
-            }
-            if(se_impar){
-                soma_parcial = numero[mensagem[k]] + numero[mensagem[k-1]]
-                soma += soma_parcial
-            }
+        for(let i = 0; i < mensagem.length; i++){
+        digt_atual = numero[mensagem[i]]
+        if(i > 0){
+            digt_anterior = numero[mensagem[i-1]]
         }
+        if(digt_anterior<digt_atual && digt_anterior !== 0){
+            digt_atual = digt_atual - 2*digt_anterior
+        }
+        soma += digt_atual
     }
-
+}
 
     return `numero adequado: ${valido}, numero: ${mensagem} e soma: ${soma}`
-};
+}
 
-console.log(`${romanToInt('cxxxii')}`)
+console.log(`${romanToInt('mmcm')}`)
