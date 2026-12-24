@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="#" type="image/x-icon">
+    <title>Switch</title>
+</head>
+<body>
+    <p id="data"></p>
+    <script>
+        let dia = ""
+        switch(new Date().getDay()){
+            case 0:
+                dia = "Sunday/Domingo";
+                break;
+            case 1:
+                dia = "Monday/Segunda";
+                break;
+            case 2:
+                dia = "Tuesday/Terça";
+                break;
+            case 3:
+                dia = "Wednesday/Quarta";
+                break;
+            case 4:
+                dia = "Thursday/Quinta";
+                break;
+            case 5:
+                dia = "Friday/Sexta";
+                break;
+            case 6:
+                dia = "Saturday/Sábado";
+                break;
+        }
+        document.getElementById("data").innerHTML = dia;
+    </script>
+</body>
+</html>
