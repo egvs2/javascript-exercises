@@ -66,8 +66,8 @@ var romanToInt = function(s) {
             digt_atual = digt_atual - 2*digt_anterior
         }
         soma += digt_atual
+        }
     }
-}
 
     return `numero adequado: ${valido}, numero: ${mensagem} e soma: ${soma}`
 }
