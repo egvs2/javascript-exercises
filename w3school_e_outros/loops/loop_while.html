@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="#" type="image/x-icon">
+    <title>Loop while</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+        const carros = ["BMW", "Volvo", "Saab", "Ford", "Maverick"];
+        let texto = ""
+        let i = 0
+
+        while(i < carros.length){
+            texto += carros[i] + "<br>"
+            i++
+        }
+        document.getElementById("demo").innerHTML = texto;
+
+    </script>
+</body>
+</html>
