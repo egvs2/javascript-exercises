@@ -53,7 +53,6 @@ javascript-exercises/
 └── w3school_e_outros
     ├── loops
     └── strings
-
 ```
 
 ## Como usar

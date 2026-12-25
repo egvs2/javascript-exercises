@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="#" type="image/x-icon">
+    <title>String Methods</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="e-mail"></p>
+    <p id="comentario"></p>
+    <script>
+        /*1. Você recebeu um nome de usuário cheio de espaços extras e com letras maiúsculas/minúsculas bagunçadas: "   jOãO sIlVa   ".
+        
+            • Objetivo: Remova os espaços das pontas e transforme a string para que fique toda em letras minúsculas.
+
+            • Resultado esperado: "joão silva"*/
+
+        let nome = "   jOãO sIlVa   "
+
+        document.getElementById("demo").innerHTML = `Nome tratado: ${nome.trim().toLowerCase()}`
+
+        /*2. Crie uma lógica que receba uma string de e-mail (ex: "dev@empresa.com.br") e verifique se ela:
+
+            1. Contém o caractere "@".
+
+            2. Termina com ".com" ou ".com.br".
+
+            • Objetivo: Retorne true se ambas as condições forem verdadeiras, ou false caso contrário.*/
+
+        let email = "fulano@bol.com.br"
+        let Resultado = ""
+
+        if(email.includes("@") && (email.endsWith(".com") || email.endsWith(".com.br"))){
+                Resultado = `e-mail valido: ${email}`
+        }else{
+                Resultado = `e-mail invalido: ${email}`
+        }
+
+        document.getElementById("e-mail").innerHTML = Resultado
+        
+        /*3. Você tem um comentário de um usuário: "Esse produto é muito ruim, realmente ruim demais!".
+
+            • Objetivo: Substitua todas as ocorrências da palavra "ruim" por "****".
+
+            • Resultado esperado: "Esse produto é muito ****, realmente **** demais!"*/
+
+        let comentario = "Esse produto é muito ruim, realmente ruim demais!"
+        let tratamento = comentario.toLowerCase().split(" ")
+        let composicao = ""
+
+        for(x of tratamento){
+            if(x.includes("ruim")){
+                composicao += `${x.replace(/\bruim\b/gi, "****")} `
+            }else {
+                composicao += `${x} `
+            }
+            
+        }
+        document.getElementById("comentario").innerHTML = composicao.trim()
+
+
+
+    </script>
+</body>
+</html>
