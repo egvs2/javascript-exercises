@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="#" type="image/x-icon">
+    <title>Strings</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="tamanho"></p>
+    <p id="lista"></p>
+</body>
+    <script>
+        let frase = "Olá mundo!"
+        let tamanho =  frase.length
+        document.getElementById("demo").innerHTML = `A frase é : ${frase}`
+        document.getElementById("tamanho").innerHTML = `O tamanho da frase é: ${tamanho}`
+
+        let header = "Template strings"
+        let tags = ["template strings","javascript","es6"]
+
+        let html = `<h2>${header}</h2><ul>`
+
+        for(let x of tags){
+            html += `<li>${x}</li>`
+        }
+        html += `</ul>`;
+
+        document.getElementById("lista").innerHTML = html
+    </script>
+</html>
