@@ -51,7 +51,8 @@ javascript-exercises/
 │       ├── inspetor-de-string
 │       └── string_transformer
 └── w3school_e_outros
-    └── loops
+    ├── loops
+    └── strings
 
 ```
 
