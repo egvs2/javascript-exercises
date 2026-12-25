@@ -7,9 +7,11 @@
     <title>String Methods</title>
 </head>
 <body>
+    <p id="titulo"></p>
     <p id="demo"></p>
     <p id="e-mail"></p>
     <p id="comentario"></p>
+    <p id="nome"></p>
     <script>
         /*1. Você recebeu um nome de usuário cheio de espaços extras e com letras maiúsculas/minúsculas bagunçadas: "   jOãO sIlVa   ".
         
@@ -60,8 +62,27 @@
         }
         document.getElementById("comentario").innerHTML = composicao.trim()
 
+        /*Em blogs, os títulos dos artigos viram URLs amigáveis (slugs). Dado o título "Como Aprender JavaScript em 2026".
 
+            • Objetivo: Converta todo o texto para minúsculas e troque os espaços por hífens (-).
 
+            • Resultado esperado: "como-aprender-javascript-em-2026"*/
+
+        let titulo = "Como Aprender JavaScript em 2026"
+        let convercao_titulo = titulo.toLowerCase().split(" ").join("-")
+
+        document.getElementById("titulo").innerHTML = convercao_titulo
+
+        /*5. Dada a string "Maria Oliveira Souza".
+
+            • Objetivo: Use os métodos de string para extrair apenas o primeiro nome e a inicial do último sobrenome, seguidos de um ponto.
+
+            • Resultado esperado: "Maria S."*/
+        let nome_completo = "Maria Oliveira Souza"
+        let nome_completo_tratamento = nome_completo.split(" ")
+        let nome_normalizado = `${nome_completo_tratamento[0]} ${nome_completo_tratamento.at(-1)[0]}.`
+
+        document.getElementById("nome").innerHTML = nome_normalizado.trim()
     </script>
 </body>
 </html>
