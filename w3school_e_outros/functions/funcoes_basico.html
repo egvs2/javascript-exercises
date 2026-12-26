@@ -9,6 +9,7 @@
 <body>
     <p id="saudacao"></p>
     <p id="desconto"></p>
+    <p id="p_invertida"></p>
     <script>
         /*1. Crie uma função chamada saudar que receba dois parâmetros: nome e periodo (ex: "manhã", "tarde", "noite").
 
@@ -41,7 +42,39 @@
             return preco_original * (1 - desconto/100)
         }
 
-        document.getElementById("desconto").innerHTML = `Valor original: R$ ${valor_o} <br> Desconto: ${desc}% <br> Valor do desconto: R$ ${calcularDesconto(valor_o, desc)}`
+        document.getElementById("desconto").innerHTML = `Valor original: R$ ${valor_o} <br> Desconto: ${desc}% --> R$ ${valor_o - calcularDesconto(valor_o, desc)}<br> Valor com desconto: R$ ${calcularDesconto(valor_o, desc)}`
+
+        /*3. Crie uma função ehPalindromo que receba uma palavra e retorne true se ela for lida da mesma forma de trás para frente (ignorando maiúsculas/minúsculas), ou false caso contrário.
+
+            • Objetivo: Combinar lógica de função com métodos de string/array.
+
+            • Exemplo: ehPalindromo("Arara") → true | ehPalindromo("JavaScript") → false*/
+        let palavra_teste = "arara"
+        function ehPalindromo(palavra){
+            let p_invertida = palavra.split("").reverse().join("")
+
+            if(p_invertida === palavra){
+                return true
+            }else {
+                return false
+            }
+        }
+
+        document.getElementById("p_invertida").innerHTML = `Teste palíndromo: ${palavra_teste}<br>Palíndromo: ${ehPalindromo(palavra_teste)}`
+
+        /*4. Crie uma função chamada filtrarUsuarios que receba um array de idades e uma função de callback criterio.
+
+            • Objetivo: Percorrer o array e retornar um novo array contendo apenas as idades que passarem no teste da função criterio (sem usar o .filter() nativo, para treinar o conceito).
+
+            • Exemplo de uso:
+            const maiorDeIdade = (idade) => idade >= 18;
+            filtrarUsuarios([12, 25, 17, 30, 18], maiorDeIdade); // Resultado: [25, 30, 18]*/
+
+        /*5. Crie uma função criarContador que receba um valor inicial (padrão 0) e retorne um objeto com duas funções internas: incrementar() e obterValor().
+
+            • Objetivo: Usar closure para que o valor do contador fique protegido dentro da função e não possa ser alterado diretamente de fora.
+
+            • Exemplo de uso:*/
     </script>
 </body>
 </html>
