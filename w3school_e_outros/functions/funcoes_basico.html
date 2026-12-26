@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="#" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funções</title>
+</head>
+<body>
+    <p id="saudacao"></p>
+    <script>
+        /*1. Crie uma função chamada saudar que receba dois parâmetros: nome e periodo (ex: "manhã", "tarde", "noite").
+
+            • Objetivo: Retornar uma mensagem formatada. Se o periodo não for passado, use "dia" como valor padrão (default parameter).
+
+            • Exemplo: saudar("Ana", "tarde") → "Boa tarde, Ana!" | saudar("Carlos") → "Bom dia, Carlos!"*/
+
+        function saudar(nome, periodo = "dia"){
+            let periodo_normalizado = periodo.toLowerCase()
+            switch(periodo_normalizado){
+                case "manhã":
+                    return `Bom dia, ${nome}!`
+                case "tarde":
+                    return `Bom tarde, ${nome}!`
+                case "noite":
+                    return `Bom noite, ${nome}!`
+            }
+        }
+
+        document.getElementById("saudacao").innerHTML = saudar("Lara", "Noite")
+    </script>
+</body>
+</html>
