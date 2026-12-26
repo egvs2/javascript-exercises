@@ -8,6 +8,7 @@
 </head>
 <body>
     <p id="saudacao"></p>
+    <p id="desconto"></p>
     <script>
         /*1. Crie uma função chamada saudar que receba dois parâmetros: nome e periodo (ex: "manhã", "tarde", "noite").
 
@@ -28,6 +29,19 @@
         }
 
         document.getElementById("saudacao").innerHTML = saudar("Lara", "Noite")
+
+        /*2. Escreva uma arrow function chamada calcularDesconto que receba o preco original e a porcentagem de desconto.
+
+            • Objetivo: Retornar o preço final já com o desconto aplicado.
+
+            • Exemplo: calcularDesconto(200, 15) → 170*/
+        let valor_o = 200
+        let desc = 15
+        function calcularDesconto(preco_original, desconto){
+            return preco_original * (1 - desconto/100)
+        }
+
+        document.getElementById("desconto").innerHTML = `Valor original: R$ ${valor_o} <br> Desconto: ${desc}% <br> Valor do desconto: R$ ${calcularDesconto(valor_o, desc)}`
     </script>
 </body>
 </html>
