@@ -3,9 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="#" type="image/x-icon">
     <title>Arrow Functions</title>
 </head>
 <body>
-    
+    <p>1. <strong>Dobro do número</strong>: Crie uma arrow function dobrar que receba um número e retorne o dobro dele.</p>
+    <p id="dobro"></p>
+    <p>2. <strong>Verificador de paridade</strong>: Crie uma arrow function ehPar que receba um número e retorne true se for par ou false se for ímpar.</p>
+    <p id="paridade"></p>
+    <script>
+        /*1. Dobro do número: Crie uma arrow function dobrar que receba um número e retorne o dobro dele.*/
+
+        let num = 90
+        const dobro = (numero) => numero*2
+        document.getElementById("dobro").innerHTML = `O dobro de ${num} é: ${dobro(num)}`
+
+        /*2. Verificador de paridade: Crie uma arrow function ehPar que receba um número e retorne true se for par ou false se for ímpar.*/
+
+        num = 9
+        const ehPar = (num) => num%2 === 0
+        document.getElementById("paridade").innerHTML = `O número ${num} é par? ${ehPar(num)}`
+    </script>
 </body>
 </html>
