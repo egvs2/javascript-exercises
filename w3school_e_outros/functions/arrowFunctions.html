@@ -35,6 +35,8 @@
     <p id="area"></p>
     <p>5. Classificador de nota: Crie uma arrow function avaliarNota que receba uma nota (0 a 10) e retorne "Aprovado" (nota >= 7), "Recuperação" (entre 5 e 6.9) ou "Reprovado" (menor que 5)</p>
     <p id="Classificador"></p>
+    <p>6. Criar usuário (pegadinha clássica!): Crie uma arrow function criarUsuario que receba nome e idade e retorne implicitamente (em uma linha) um objeto { nome, idade, ativo: true }.</p>
+    <p id="usuario"></p>
     <script>
         /*1. Dobro do número: Crie uma arrow function dobrar que receba um número e retorne o dobro dele.*/
 
@@ -58,12 +60,12 @@
         function calcularArea(base, altura) {
             return base * altura;
         }
-        
         */
         const calcularArea = (base, altura) => base*altura
         document.getElementById("area").innerHTML = `o valor da área é: ${calcularArea(4,5)}`;
 
         /*5. Classificador de nota: Crie uma arrow function avaliarNota que receba uma nota (0 a 10) e retorne "Aprovado" (nota >= 7), "Recuperação" (entre 5 e 6.9) ou "Reprovado" (menor que 5).*/
+
         const nota = (nota) => {
             if(nota >= 7){
                 return "Aprovado"
@@ -74,7 +76,12 @@
             }
         }
 
-        document.getElementById("Classificador").innerHTML = nota()
+        document.getElementById("Classificador").innerHTML = nota(9)
+
+        /*6. Criar usuário (pegadinha clássica!): Crie uma arrow function criarUsuario que receba nome e idade e retorne implicitamente (em uma linha) um objeto { nome, idade, ativo: true }.*/
+
+        const criarUsuario = (nome, idade) => ({nome, idade, "ativo":true})
+        document.getElementById("usuario").innerHTML = JSON.stringify(criarUsuario("Josefa", 56))
     </script>
 </body>
 </html>
