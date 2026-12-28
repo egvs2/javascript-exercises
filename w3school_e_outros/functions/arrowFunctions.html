@@ -7,11 +7,27 @@
     <title>Arrow Functions</title>
 </head>
 <body>
+    <details>
+        <summary>Título</summary>
+        Conteúdo
+        Segundo<br>Conteúdo
+    </details>
     <p>1. <strong>Dobro do número</strong>: Crie uma arrow function dobrar que receba um número e retorne o dobro dele.</p>
     <p id="dobro"></p>
     <p>2. <strong>Verificador de paridade</strong>: Crie uma arrow function ehPar que receba um número e retorne true se for par ou false se for ímpar.</p>
     <p id="paridade"></p>
+    <p>3. <strong>Saudação personalizada</strong>: Crie uma arrow function saudar que receba um nome (com valor padrão "Visitante") e retorne "Olá, [nome]!" usando template strings.</p>
     <p id="saudacao"></p>
+    <p>4. <strong>Converter para arrow function</strong>: Reescreva a função tradicional abaixo usando a sintaxe de arrow function:
+        <pre style="margin-left: 1em;">
+            <code>
+                function calcularArea(base, altura) {
+                    return base * altura;
+                }
+            </code>
+        </pre>
+    </p>
+    <p id="area"></p>
     <script>
         /*1. Dobro do número: Crie uma arrow function dobrar que receba um número e retorne o dobro dele.*/
 
@@ -24,12 +40,23 @@
         num = 9
         const ehPar = (num) => num%2 === 0
         document.getElementById("paridade").innerHTML = `O número ${num} é par? ${ehPar(num)}`
+
         /*3. Saudação personalizada: Crie uma arrow function saudar que receba um nome (com valor padrão "Visitante") e retorne "Olá, [nome]!" usando template strings.*/
 
         const saudar = (nome="Visitante") => `Olá, ${nome}!`
-        document.getElementById("saudacao").innerHTML = saudar("Maria")
+        document.getElementById("saudacao").innerHTML = saudar("Maria");
 
-        /*4. Converter para arrow function: Reescreva a função tradicional abaixo usando a sintaxe de arrow function:*/
+        /*4. Converter para arrow function: Reescreva a função tradicional abaixo usando a sintaxe de arrow function:
+
+        function calcularArea(base, altura) {
+            return base * altura;
+        }
+        
+        */
+        const calcularArea = (base, altura) => base*altura
+        document.getElementById("area").innerHTML = `o valor da área é: ${calcularArea(4,5)}`;
+
+
     </script>
 </body>
 </html>
