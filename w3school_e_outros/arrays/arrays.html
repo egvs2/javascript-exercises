@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+</head>
+<body>
+    <p>1. Crie uma função que receba um array de números e retorne a soma de todos eles. <br>
+        • Entrada: [10, 20, 30, 40] <br>
+        • Saída esperada: 100
+    </p>
+    <p id="soma"></p>
+    <p>2. Dado um array de números, encontre e retorne o maior e o menor valor (pode ser em um objeto { maior, menor } ou um array [menor, maior]). <br>
+
+    • Entrada: [15, 3, 28, 8, 12] <br>
+
+    • Saída esperada: { menor: 3, maior: 28 }</p>
+    <p id="maior"></p>
+    <script>
+        /*Crie uma função que receba um array de números e retorne a soma de todos eles.
+        • Entrada: [10, 20, 30, 40]
+        • Saída esperada: 100*/
+        const soma = (soma) => {
+            let s = 0
+            for(let x=0; x < soma.length; x++){
+                s += soma[x]
+            }
+            return s
+        }
+        document.getElementById("soma").innerHTML = `A soma é: ${soma([10, 20, 30, 40])}`
+
+        /*Dado um array de números, encontre e retorne o maior e o menor valor (pode ser em um objeto { maior, menor } ou um array [menor, maior]).
+
+        Entrada: [15, 3, 28, 8, 12]
+
+        Saída esperada: { menor: 3, maior: 28 }*/
+
+        const maior_numero = (numeros) => {
+            if (numeros.length === 0) return null
+
+            let maior = numeros[0]
+            let menor = numeros[0]
+
+            for(let i=1; i < numeros.length; i++){
+                if(numeros[i] > maior){
+                    maior = numeros[i]
+                }
+                if(numeros[i] < menor){
+                    menor = numeros[i]
+                }
+            }
+            return {maior, menor}
+        }
+
+        const resultado = maior_numero([15, 3, 28, 8, 12])
+        document.getElementById("maior").innerHTML = `Maior: ${resultado.maior} <br>Menor: ${resultado.menor}`
+
+        
+    </script>
+</body>
+</html>
