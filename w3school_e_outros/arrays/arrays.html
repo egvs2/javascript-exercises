@@ -36,8 +36,8 @@
 
         Saída esperada: { menor: 3, maior: 28 }*/
 
-        const maior_numero = (numeros) => {
-            if (numeros.length === 0) return null
+        const maior_numero = (numeros) => ({
+            /*if (numeros.length === 0) return null
 
             let maior = numeros[0]
             let menor = numeros[0]
@@ -50,13 +50,15 @@
                     menor = numeros[i]
                 }
             }
-            return {maior, menor}
-        }
+            return {maior, menor}*/
+            maior: Math.max(...numeros),
+            menor: Math.min(...numeros)
+        })
 
         const resultado = maior_numero([15, 3, 28, 8, 12])
         document.getElementById("maior").innerHTML = `Maior: ${resultado.maior} <br>Menor: ${resultado.menor}`
 
-        
+
     </script>
 </body>
 </html>
