@@ -12,7 +12,7 @@ Este repositório serve como:
 
  
 ```tree
-javascript-exercises/
+avascript-exercises/
 ├── Desafios_leetcode
 │   ├── palindrome_number
 │   ├── roman_to_integer
@@ -51,6 +51,8 @@ javascript-exercises/
 │       ├── inspetor-de-string
 │       └── string_transformer
 └── w3school_e_outros
+    ├── arrays
+    ├── functions
     ├── loops
     └── strings
 ```
